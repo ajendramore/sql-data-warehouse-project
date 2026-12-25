@@ -3,7 +3,7 @@
 Create Database and Schemas
 ============================================================
 Script Perpose :
-	This script create a new database named 'DataWarehouse' after checking it it already exists.
+	This script create a new database named 'DataWarehouse' after checking if it already exists.
 	if database is exist then it will drop and recreate. Additionally the script sets up three schemas within the database : 'bronze', 'silver' and 'gold'.
 WARNING :
 	Running this script will drop entier 'DataWarehouse' database it it exists.
